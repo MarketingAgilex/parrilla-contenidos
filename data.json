@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-25T00:57:36+00:00",
+ "actualizado": "2026-11-30T22:26:33+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -348,7 +348,7 @@
    "url": "https://app.notion.com/p/Thanksgiving-41fd8f935b2c8038bb58c937886850f7",
    "pieza": "Thanksgiving",
    "fecha": "2026-11-26",
-   "estado": "Por publicar",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [
     "Conexión"
@@ -373,14 +373,43 @@
    "leads": null
   },
   {
-   "id": "41ed8f93-5b2c-801a-baee-d085f3ac8466",
-   "url": "https://app.notion.com/p/Visita-clientes-FELIPE-41ed8f935b2c801abaeed085f3ac8466",
-   "pieza": "Visita clientes FELIPE",
-   "fecha": "2026-11-27",
-   "estado": "Programado",
+   "id": "41ed8f93-5b2c-80a5-bcc8-c5413a58383a",
+   "url": "https://app.notion.com/p/Casillero-USA-LATAM-1-41ed8f935b2c80a5bcc8c5413a58383a",
+   "pieza": "Casillero USA - LATAM 1",
+   "fecha": "2026-11-30",
+   "estado": "Publicado",
+   "formato": "Imagen",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "428d8f93-5b2c-80c1-877e-fa210d9dd95f",
+   "url": "https://app.notion.com/p/Cliente-MX-428d8f935b2c80c1877efa210d9dd95f",
+   "pieza": "Cliente MX",
+   "fecha": "2026-11-30",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [
-    "Conexión"
+    "Conexión",
+    "Testimonio"
    ],
    "redes": [
     "Instagram",
@@ -389,7 +418,7 @@
     "Facebook"
    ],
    "paises": [
-    "Colombia"
+    "México"
    ],
    "marca": null,
    "servicios": [],
@@ -427,15 +456,14 @@
    "leads": null
   },
   {
-   "id": "41ed8f93-5b2c-804b-8bcc-fbef16dddc22",
-   "url": "https://app.notion.com/p/Navidad-1-41ed8f935b2c804b8bccfbef16dddc22",
-   "pieza": "Navidad 1",
+   "id": "41ed8f93-5b2c-801a-baee-d085f3ac8466",
+   "url": "https://app.notion.com/p/Visita-clientes-FELIPE-41ed8f935b2c801abaeed085f3ac8466",
+   "pieza": "Visita clientes FELIPE",
    "fecha": "2026-11-30",
-   "estado": "Programado",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [
-    "Conexión",
-    "Venta"
+    "Conexión"
    ],
    "redes": [
     "Instagram",
@@ -1090,34 +1118,6 @@
    "id": "41ed8f93-5b2c-80fb-affc-e8a1a89a7b37",
    "url": "https://app.notion.com/p/Casillero-USA-GU-41ed8f935b2c80fbaffce8a1a89a7b37",
    "pieza": "Casillero USA - GU",
-   "fecha": null,
-   "estado": "Por publicar",
-   "formato": "Imagen",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "Facebook"
-   ],
-   "paises": [
-    "USA"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "41ed8f93-5b2c-80a5-bcc8-c5413a58383a",
-   "url": "https://app.notion.com/p/Casillero-USA-LATAM-1-41ed8f935b2c80a5bcc8c5413a58383a",
-   "pieza": "Casillero USA - LATAM 1",
    "fecha": null,
    "estado": "Por publicar",
    "formato": "Imagen",
@@ -2046,6 +2046,35 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "41ed8f93-5b2c-804b-8bcc-fbef16dddc22",
+   "url": "https://app.notion.com/p/Navidad-1-41ed8f935b2c804b8bccfbef16dddc22",
+   "pieza": "Navidad 1",
+   "fecha": null,
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [
+    "Conexión",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
