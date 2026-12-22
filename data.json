@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:04:36+00:00",
+ "actualizado": "2026-12-22T22:06:38+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -598,6 +598,25 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-80b6-af5c-c3464be86df8",
+   "url": "https://app.notion.com/p/VIDEO-NAVIDAD-USA-43ed8f935b2c80b6af5cc3464be86df8",
+   "pieza": "VIDEO NAVIDAD USA",
+   "fecha": "2026-12-21",
+   "estado": "Publicado",
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8067-bfae-ef73215ff51c",
    "url": "https://app.notion.com/p/Barranquilla-41ed8f935b2c8067bfaeef73215ff51c",
    "pieza": "Barranquilla",
@@ -1025,6 +1044,25 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8072-92d5-f747c2c116dc",
+   "url": "https://app.notion.com/p/CARRUSEL-NAVIDAD-CO-43ed8f935b2c807292d5f747c2c116dc",
+   "pieza": "CARRUSEL NAVIDAD CO",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
