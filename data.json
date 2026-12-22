@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:18:46+00:00",
+ "actualizado": "2026-12-22T22:20:48+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1982,6 +1982,27 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-801f-9bad-e3c76d20ec8c",
+   "url": "https://app.notion.com/p/IMAGEN-1-DE-PERU-A-EC-43ed8f935b2c801f9bade3c76d20ec8c",
+   "pieza": "IMAGEN 1 DE PERU A EC",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43ed8f93-5b2c-80eb-9a15-e8c8a0354b4d",
    "url": "https://app.notion.com/p/IMAGEN-1-GENERAL-GILBOX-43ed8f935b2c80eb9a15e8c8a0354b4d",
    "pieza": "IMAGEN 1 GENERAL ÁGILBOX",
@@ -2006,10 +2027,73 @@
    "pieza": "IMAGEN 2 GENERAL ÁGILBOX",
    "fecha": null,
    "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8094-90a1-cbf44d02dfb7",
+   "url": "https://app.notion.com/p/IMAGEN-ALIADOS-CO-43ed8f935b2c809490a1cbf44d02dfb7",
+   "pieza": "IMAGEN ALIADOS CO",
+   "fecha": null,
+   "estado": null,
    "formato": null,
    "categorias": [],
    "redes": [],
    "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-807c-a15c-e04f147203d9",
+   "url": "https://app.notion.com/p/IMAGEN-ENVIOS-A-PERU-43ed8f935b2c807ca15ce04f147203d9",
+   "pieza": "IMAGEN ENVIOS A PERU",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8042-9e20-e313364d331b",
+   "url": "https://app.notion.com/p/IMAGEN-ENVIOS-DE-CO-A-EC-43ed8f935b2c80429e20e313364d331b",
+   "pieza": "IMAGEN ENVIOS DE CO A EC",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
