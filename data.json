@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:20:48+00:00",
+ "actualizado": "2026-12-22T22:22:50+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -2043,19 +2043,42 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-8030-a365-ed2ffe6ea011",
+   "url": "https://app.notion.com/p/IMAGEN-ALIADOS-CO-43ed8f935b2c8030a365ed2ffe6ea011",
+   "pieza": "IMAGEN ALIADOS CO",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43ed8f93-5b2c-8094-90a1-cbf44d02dfb7",
    "url": "https://app.notion.com/p/IMAGEN-ALIADOS-CO-43ed8f935b2c809490a1cbf44d02dfb7",
    "pieza": "IMAGEN ALIADOS CO",
    "fecha": null,
    "estado": null,
-   "formato": null,
+   "formato": "Imagen",
    "categorias": [],
    "redes": [],
-   "paises": [],
+   "paises": [
+    "Colombia"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
-   "tiene_referencia": 0,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -2213,6 +2236,90 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8044-93ef-e8632ec44703",
+   "url": "https://app.notion.com/p/IMAGEN-GILCARGO-1-43ed8f935b2c804493efe8632ec44703",
+   "pieza": "IMAGEN ÁGILCARGO 1",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8067-9c26-ca642c008a37",
+   "url": "https://app.notion.com/p/IMAGEN-GILCARGO-2-43ed8f935b2c80679c26ca642c008a37",
+   "pieza": "IMAGEN ÁGILCARGO 2",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80ae-8f77-c067ba5cfd48",
+   "url": "https://app.notion.com/p/IMAGEN-GILCARGO-3-43ed8f935b2c80ae8f77c067ba5cfd48",
+   "pieza": "IMAGEN ÁGILCARGO 3",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8069-b701-df69be1aa9c8",
+   "url": "https://app.notion.com/p/IMAGEN-GILCARGO-4-43ed8f935b2c8069b701df69be1aa9c8",
+   "pieza": "IMAGEN ÁGILCARGO 4",
+   "fecha": null,
+   "estado": null,
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
