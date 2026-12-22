@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:06:38+00:00",
+ "actualizado": "2026-12-22T22:12:42+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1050,6 +1050,25 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-8009-a5ed-db21b8aab6ad",
+   "url": "https://app.notion.com/p/CARRUSEL-NAVIDAD-AGILBOX-43ed8f935b2c8009a5eddb21b8aab6ad",
+   "pieza": "CARRUSEL NAVIDAD AGILBOX",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43ed8f93-5b2c-8072-92d5-f747c2c116dc",
    "url": "https://app.notion.com/p/CARRUSEL-NAVIDAD-CO-43ed8f935b2c807292d5f747c2c116dc",
    "pieza": "CARRUSEL NAVIDAD CO",
@@ -2030,6 +2049,25 @@
    "paises": [
     "México"
    ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80c1-ac57-d035fb4b684e",
+   "url": "https://app.notion.com/p/IMAGEN-NAVIDAD-EC-43ed8f935b2c80c1ac57d035fb4b684e",
+   "pieza": "IMAGEN NAVIDAD EC",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
    "marca": null,
    "servicios": [],
    "etapa": null,
