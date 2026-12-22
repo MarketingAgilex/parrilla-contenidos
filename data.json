@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:22:50+00:00",
+ "actualizado": "2026-12-22T22:24:53+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1557,6 +1557,27 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-809c-9cc2-ce3706a100f2",
+   "url": "https://app.notion.com/p/EDICI-N-PARIS-43ed8f935b2c809c9cc2ce3706a100f2",
+   "pieza": "EDICIÓN PARIS",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -3288,6 +3309,25 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8022-b283-d79a69033586",
+   "url": "https://app.notion.com/p/VIDEO-NAVIDAD-CO-43ed8f935b2c8022b283d79a69033586",
+   "pieza": "VIDEO NAVIDAD CO",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
