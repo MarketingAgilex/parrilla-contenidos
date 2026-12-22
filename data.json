@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:24:53+00:00",
+ "actualizado": "2026-12-22T22:58:16+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -617,6 +617,93 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-8025-ad9e-d00299fd3148",
+   "url": "https://app.notion.com/p/VIDEO-DD-MX-1-43ed8f935b2c8025ad9ed00299fd3148",
+   "pieza": "VIDEO DD MX - 1",
+   "fecha": "2026-12-22",
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80fd-99a2-f2474358699c",
+   "url": "https://app.notion.com/p/VIDEO-JOSE-CLIENTES-43ed8f935b2c80fd99a2f2474358699c",
+   "pieza": "VIDEO JOSE CLIENTES",
+   "fecha": "2026-12-23",
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia",
+    "México",
+    "Ecuador",
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8065-af41-c7a4fc2c5de8",
+   "url": "https://app.notion.com/p/VIDEO-DD-MX-5-43ed8f935b2c8065af41c7a4fc2c5de8",
+   "pieza": "VIDEO DD MX - 5",
+   "fecha": "2026-12-28",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8075-81c8-e3e05a384caa",
+   "url": "https://app.notion.com/p/VIDEO-DD-MX-3-43ed8f935b2c807581c8e3e05a384caa",
+   "pieza": "VIDEO DD MX - 3",
+   "fecha": "2026-12-30",
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8067-bfae-ef73215ff51c",
    "url": "https://app.notion.com/p/Barranquilla-41ed8f935b2c8067bfaeef73215ff51c",
    "pieza": "Barranquilla",
@@ -706,7 +793,7 @@
    "url": "https://app.notion.com/p/Bodega-China-1-409d8f935b2c80bf9d1afb0ddb231482",
    "pieza": "Bodega China 1",
    "fecha": null,
-   "estado": "Por publicar",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [
     "Informativo",
@@ -735,7 +822,7 @@
    "url": "https://app.notion.com/p/Bodega-China-2-409d8f935b2c8094a8e3f01121b67db8",
    "pieza": "Bodega China 2",
    "fecha": null,
-   "estado": "Por publicar",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [
     "Informativo",
@@ -1010,6 +1097,27 @@
    ],
    "paises": [
     "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8024-acb4-ef3c07df994d",
+   "url": "https://app.notion.com/p/CARRUSEL-ALIADOS-USA-43ed8f935b2c8024acb4ef3c07df994d",
+   "pieza": "CARRUSEL ALIADOS USA",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "USA"
    ],
    "marca": null,
    "servicios": [],
@@ -3035,6 +3143,51 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-809c-acdc-e2edbf03da3c",
+   "url": "https://app.notion.com/p/VIDEO-A-O-NUEVO-43ed8f935b2c809cacdce2edbf03da3c",
+   "pieza": "VIDEO AÑO NUEVO",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia",
+    "México",
+    "Ecuador",
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8011-849f-e6ef7ce2126d",
+   "url": "https://app.notion.com/p/VIDEO-BODEGA-ELKIN-MX-43ed8f935b2c8011849fe6ef7ce2126d",
+   "pieza": "VIDEO BODEGA ELKIN MX",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "401d8f93-5b2c-808c-af20-e95bf6d675be",
    "url": "https://app.notion.com/p/Video-CC-Visto-401d8f935b2c808caf20e95bf6d675be",
    "pieza": "Video CC Visto",
@@ -3058,6 +3211,237 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-803d-a690-ec7bb529e9ac",
+   "url": "https://app.notion.com/p/VIDEO-CUEROS-EC-43ed8f935b2c803da690ec7bb529e9ac",
+   "pieza": "VIDEO CUEROS EC",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80e2-9b12-f93137d7c211",
+   "url": "https://app.notion.com/p/VIDEO-CUEROS-EC-43ed8f935b2c80e29b12f93137d7c211",
+   "pieza": "VIDEO CUEROS EC",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-803b-8bf0-e062d7ca7ffb",
+   "url": "https://app.notion.com/p/VIDEO-DD-MX-2-43ed8f935b2c803b8bf0e062d7ca7ffb",
+   "pieza": "VIDEO DD MX - 2",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-805b-b89a-c2455735c8d5",
+   "url": "https://app.notion.com/p/VIDEO-DD-MX-4-43ed8f935b2c805bb89ac2455735c8d5",
+   "pieza": "VIDEO DD MX - 4",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80b0-b1e4-e8df0a8e92e6",
+   "url": "https://app.notion.com/p/VIDEO-D-A-DE-LAS-VELITAS-43ed8f935b2c80b0b1e4e8df0a8e92e6",
+   "pieza": "VIDEO DÍA DE LAS VELITAS",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8073-8350-cb59e820ff86",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-43ed8f935b2c80738350cb59e820ff86",
+   "pieza": "VIDEO EC EN QUITO STEPHA",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8025-b20c-c47abb8b75ae",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-1-43ed8f935b2c8025b20cc47abb8b75ae",
+   "pieza": "VIDEO EC EN QUITO STEPHA (1)",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80f6-a802-e568187dab38",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-2-43ed8f935b2c80f6a802e568187dab38",
+   "pieza": "VIDEO EC EN QUITO STEPHA (2)",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80a4-8ec3-d74101157b6a",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-3-43ed8f935b2c80a48ec3d74101157b6a",
+   "pieza": "VIDEO EC EN QUITO STEPHA (3)",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80a7-b31f-c43929f8ed66",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-4-43ed8f935b2c80a7b31fc43929f8ed66",
+   "pieza": "VIDEO EC EN QUITO STEPHA (4)",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-801b-8189-f66da3b3969a",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-5-43ed8f935b2c801b8189f66da3b3969a",
+   "pieza": "VIDEO EC EN QUITO STEPHA (5)",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -3093,6 +3477,27 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-8089-bae5-f009df058092",
+   "url": "https://app.notion.com/p/VIDEO-FERIA-DE-CALI-43ed8f935b2c8089bae5f009df058092",
+   "pieza": "VIDEO FERIA DE CALI",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "888d8f93-5b2c-82b2-9aef-01455c9407d6",
    "url": "https://app.notion.com/p/Video-fulfillment-COMERCIANTEX-888d8f935b2c82b29aef01455c9407d6",
    "pieza": "Video fulfillment COMERCIANTEX",
@@ -3111,6 +3516,27 @@
    ],
    "paises": [
     "Comerciantex"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8060-bb2e-ec57c3352124",
+   "url": "https://app.notion.com/p/VIDEO-FULFILLMENT-ELKIS-43ed8f935b2c8060bb2eec57c3352124",
+   "pieza": "VIDEO FULFILLMENT ELKIS",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
    ],
    "marca": null,
    "servicios": [],
@@ -3315,6 +3741,93 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-8034-b000-cc33d01c3c0b",
+   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-1-43ed8f935b2c8034b000cc33d01c3c0b",
+   "pieza": "VIDEO INMERSIÓN MX ELKIS 1",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-808f-8145-f600295c0f85",
+   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-2-43ed8f935b2c808f8145f600295c0f85",
+   "pieza": "VIDEO INMERSIÓN MX ELKIS 2",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8091-8fc6-d1e2ad1cae50",
+   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-3-43ed8f935b2c80918fc6d1e2ad1cae50",
+   "pieza": "VIDEO INMERSIÓN MX ELKIS 3",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8013-ac66-f22dcaf6acba",
+   "url": "https://app.notion.com/p/VIDEO-NAVIDAD-43ed8f935b2c8013ac66f22dcaf6acba",
+   "pieza": "VIDEO NAVIDAD",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia",
+    "México",
+    "Ecuador",
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43ed8f93-5b2c-8022-b283-d79a69033586",
    "url": "https://app.notion.com/p/VIDEO-NAVIDAD-CO-43ed8f935b2c8022b283d79a69033586",
    "pieza": "VIDEO NAVIDAD CO",
@@ -3343,6 +3856,27 @@
    "categorias": [],
    "redes": [],
    "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8085-bb65-f21bf28fe286",
+   "url": "https://app.notion.com/p/VIDEO-NAVIDAD-EC-43ed8f935b2c8085bb65f21bf28fe286",
+   "pieza": "VIDEO NAVIDAD EC",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
@@ -3527,6 +4061,27 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-80e6-b8c0-fbd895f92660",
+   "url": "https://app.notion.com/p/VIDEO-RUTA-PERU-EC-43ed8f935b2c80e6b8c0fbd895f92660",
+   "pieza": "VIDEO RUTA PERU EC",
+   "fecha": null,
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "4b1d8f93-5b2c-83d5-acac-01b18edf0bf6",
    "url": "https://app.notion.com/p/Video-USA-4b1d8f935b2c83d5acac01b18edf0bf6",
    "pieza": "Video USA",
@@ -3548,6 +4103,27 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80a7-877d-ccabccaf0844",
+   "url": "https://app.notion.com/p/VIDEO-GILBOX-43ed8f935b2c80a7877dccabccaf0844",
+   "pieza": "VIDEO ÁGILBOX",
+   "fecha": null,
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
