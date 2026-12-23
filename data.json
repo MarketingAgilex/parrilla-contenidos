@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:12:11+00:00",
+ "actualizado": "2026-12-23T22:16:15+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -696,6 +696,32 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43fd8f93-5b2c-8071-9da3-c07b080df2f1",
+   "url": "https://app.notion.com/p/CARRUSEL-FIN-DE-A-O-43fd8f935b2c80719da3c07b080df2f1",
+   "pieza": "CARRUSEL FIN DE AÑO",
+   "fecha": "2026-12-28",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
