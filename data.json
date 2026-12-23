@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:32:33+00:00",
+ "actualizado": "2026-12-23T22:36:36+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -948,11 +948,18 @@
    "url": "https://app.notion.com/p/CARRUSEL-RUTAS-PROPIAS-43fd8f935b2c80a2a5e8f693647e524a",
    "pieza": "CARRUSEL RUTAS PROPIAS",
    "fecha": "2027-01-13",
-   "estado": null,
-   "formato": null,
+   "estado": "Por editar",
+   "formato": "Carrusel",
    "categorias": [],
-   "redes": [],
-   "paises": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
