@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:39:52+00:00",
+ "actualizado": "2026-12-23T22:10:09+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -315,35 +315,6 @@
    "leads": null
   },
   {
-   "id": "401d8f93-5b2c-80a1-9f9a-ef05c8cdcdc5",
-   "url": "https://app.notion.com/p/Ruta-MX-401d8f935b2c80a19f9aef05c8cdcdc5",
-   "pieza": "Ruta MX",
-   "fecha": "2026-11-26",
-   "estado": "Programado",
-   "formato": "Reel",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "Facebook",
-    "YouTube"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41fd8f93-5b2c-8038-bb58-c937886850f7",
    "url": "https://app.notion.com/p/Thanksgiving-41fd8f935b2c8038bb58c937886850f7",
    "pieza": "Thanksgiving",
@@ -513,7 +484,7 @@
    "url": "https://app.notion.com/p/Temporada-dic-CO-41ed8f935b2c807887e9cd705519479f",
    "pieza": "Temporada dic CO",
    "fecha": "2026-12-01",
-   "estado": "Programado",
+   "estado": "Publicado",
    "formato": "Imagen",
    "categorias": [
     "Conexión",
@@ -525,35 +496,6 @@
     "LinkedIn",
     "YouTube",
     "Facebook"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "401d8f93-5b2c-80d3-a461-e52e3ca4f142",
-   "url": "https://app.notion.com/p/Pymes-general-401d8f935b2c80d3a461e52e3ca4f142",
-   "pieza": "Pymes general",
-   "fecha": "2026-12-03",
-   "estado": "Programado",
-   "formato": "Reel",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "Facebook",
-    "YouTube"
    ],
    "paises": [
     "Colombia"
@@ -3094,6 +3036,35 @@
    "leads": null
   },
   {
+   "id": "401d8f93-5b2c-80d3-a461-e52e3ca4f142",
+   "url": "https://app.notion.com/p/Pymes-general-401d8f935b2c80d3a461e52e3ca4f142",
+   "pieza": "Pymes general",
+   "fecha": null,
+   "estado": "Por publicar",
+   "formato": "Reel",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook",
+    "YouTube"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8077-a44d-d20adae2f01d",
    "url": "https://app.notion.com/p/Pymes-MX-1-41ed8f935b2c8077a44dd20adae2f01d",
    "pieza": "Pymes MX 1",
@@ -3280,6 +3251,35 @@
     "TikTok",
     "YouTube",
     "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "401d8f93-5b2c-80a1-9f9a-ef05c8cdcdc5",
+   "url": "https://app.notion.com/p/Ruta-MX-401d8f935b2c80a19f9aef05c8cdcdc5",
+   "pieza": "Ruta MX",
+   "fecha": null,
+   "estado": "Por publicar",
+   "formato": "Reel",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook",
+    "YouTube"
    ],
    "paises": [
     "Colombia"
