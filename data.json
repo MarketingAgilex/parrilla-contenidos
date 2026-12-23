@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:58:16+00:00",
+ "actualizado": "2026-12-23T21:09:30+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -651,6 +651,48 @@
     "México",
     "Ecuador",
     "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43fd8f93-5b2c-80aa-808d-f9ca5eeba73a",
+   "url": "https://app.notion.com/p/VIDEO-CLIENTE-MONTSERRAT-MX-43fd8f935b2c80aa808df9ca5eeba73a",
+   "pieza": "VIDEO CLIENTE MONTSERRAT MX",
+   "fecha": "2026-12-26",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8089-bae5-f009df058092",
+   "url": "https://app.notion.com/p/VIDEO-FERIA-DE-CALI-43ed8f935b2c8089bae5f009df058092",
+   "pieza": "VIDEO FERIA DE CALI",
+   "fecha": "2026-12-26",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [],
+   "paises": [
+    "Colombia"
    ],
    "marca": null,
    "servicios": [],
@@ -3464,27 +3506,6 @@
     "YouTube",
     "Facebook"
    ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-8089-bae5-f009df058092",
-   "url": "https://app.notion.com/p/VIDEO-FERIA-DE-CALI-43ed8f935b2c8089bae5f009df058092",
-   "pieza": "VIDEO FERIA DE CALI",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [],
    "paises": [
     "Colombia"
    ],
