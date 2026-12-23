@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:52:52+00:00",
+ "actualizado": "2026-12-23T22:54:54+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1023,6 +1023,32 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-8073-8350-cb59e820ff86",
+   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-43ed8f935b2c80738350cb59e820ff86",
+   "pieza": "VIDEO EC EN QUITO STEPHA",
+   "fecha": "2027-01-12",
+   "estado": null,
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43fd8f93-5b2c-80c0-9951-f5a1c057b59e",
    "url": "https://app.notion.com/p/VIDEO-RUTA-MX-43fd8f935b2c80c09951f5a1c057b59e",
    "pieza": "VIDEO RUTA MX",
@@ -1069,6 +1095,35 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "41ed8f93-5b2c-804c-9754-d5ffe46c03af",
+   "url": "https://app.notion.com/p/Pymes-EC-3-41ed8f935b2c804c9754d5ffe46c03af",
+   "pieza": "Pymes EC 3",
+   "fecha": "2027-01-14",
+   "estado": "Por publicar",
+   "formato": "Imagen",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "LinkedIn",
+    "Facebook"
+   ],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -3191,35 +3246,6 @@
    "leads": null
   },
   {
-   "id": "41ed8f93-5b2c-804c-9754-d5ffe46c03af",
-   "url": "https://app.notion.com/p/Pymes-EC-3-41ed8f935b2c804c9754d5ffe46c03af",
-   "pieza": "Pymes EC 3",
-   "fecha": null,
-   "estado": "Por publicar",
-   "formato": "Imagen",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "LinkedIn",
-    "Facebook"
-   ],
-   "paises": [
-    "Ecuador"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41ed8f93-5b2c-8068-bd4d-f561ac645d45",
    "url": "https://app.notion.com/p/Pymes-EC-4-41ed8f935b2c8068bd4df561ac645d45",
    "pieza": "Pymes EC 4",
@@ -3931,32 +3957,6 @@
    ],
    "paises": [
     "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-8073-8350-cb59e820ff86",
-   "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-43ed8f935b2c80738350cb59e820ff86",
-   "pieza": "VIDEO EC EN QUITO STEPHA",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Ecuador"
    ],
    "marca": null,
    "servicios": [],
