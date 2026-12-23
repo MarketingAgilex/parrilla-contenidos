@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:20:19+00:00",
+ "actualizado": "2026-12-23T22:22:22+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -889,24 +889,29 @@
    "leads": null
   },
   {
-   "id": "43fd8f93-5b2c-8061-a96d-e20c91ec3e7e",
-   "url": "https://app.notion.com/p/CARRUSEL-PYMES-CO-43fd8f935b2c8061a96de20c91ec3e7e",
-   "pieza": "CARRUSEL PYMES CO",
+   "id": "41ed8f93-5b2c-8085-b672-f12d4f2ba838",
+   "url": "https://app.notion.com/p/Pymes-CO-41ed8f935b2c8085b672f12d4f2ba838",
+   "pieza": "Pymes CO",
    "fecha": "2027-01-06",
-   "estado": "Programado",
-   "formato": null,
-   "categorias": [],
+   "estado": "Por publicar",
+   "formato": "Carrusel",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
    "redes": [
     "Instagram",
     "TikTok",
     "YouTube",
     "Facebook"
    ],
-   "paises": [],
+   "paises": [
+    "Colombia"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
-   "tiene_referencia": 0,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -3004,35 +3009,6 @@
    "fecha": null,
    "estado": "Por publicar",
    "formato": "Imagen",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "41ed8f93-5b2c-8085-b672-f12d4f2ba838",
-   "url": "https://app.notion.com/p/Pymes-CO-41ed8f935b2c8085b672f12d4f2ba838",
-   "pieza": "Pymes CO",
-   "fecha": null,
-   "estado": "Por publicar",
-   "formato": "Carrusel",
    "categorias": [
     "Informativo",
     "Venta"
