@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:24:24+00:00",
+ "actualizado": "2026-12-23T22:28:28+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -970,6 +970,25 @@
    "leads": null
   },
   {
+   "id": "43fd8f93-5b2c-80a2-a5e8-f693647e524a",
+   "url": "https://app.notion.com/p/CARRUSEL-RUTAS-43fd8f935b2c80a2a5e8f693647e524a",
+   "pieza": "CARRUSEL RUTAS",
+   "fecha": "2027-01-13",
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8067-bfae-ef73215ff51c",
    "url": "https://app.notion.com/p/Barranquilla-41ed8f935b2c8067bfaeef73215ff51c",
    "pieza": "Barranquilla",
@@ -1471,25 +1490,6 @@
    "paises": [
     "Colombia"
    ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43fd8f93-5b2c-80a2-a5e8-f693647e524a",
-   "url": "https://app.notion.com/p/CARRUSEL-RUTAS-43fd8f935b2c80a2a5e8f693647e524a",
-   "pieza": "CARRUSEL RUTAS",
-   "fecha": null,
-   "estado": null,
-   "formato": null,
-   "categorias": [],
-   "redes": [],
-   "paises": [],
    "marca": null,
    "servicios": [],
    "etapa": null,
