@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:16:15+00:00",
+ "actualizado": "2026-12-23T22:18:17+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -754,6 +754,34 @@
    "leads": null
   },
   {
+   "id": "43fd8f93-5b2c-80bf-a68e-edd83ff9c540",
+   "url": "https://app.notion.com/p/IMAGEN-FIN-DE-A-O-43fd8f935b2c80bfa68eedd83ff9c540",
+   "pieza": "IMAGEN FIN DE AÑO",
+   "fecha": "2026-12-30",
+   "estado": "Programado",
+   "formato": null,
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ecuador",
+    "México",
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43ed8f93-5b2c-8075-81c8-e3e05a384caa",
    "url": "https://app.notion.com/p/VIDEO-DD-MX-3-43ed8f935b2c807581c8e3e05a384caa",
    "pieza": "VIDEO DD MX - 3",
@@ -798,6 +826,32 @@
     "México",
     "Ecuador",
     "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43fd8f93-5b2c-805d-8fa0-f9f4358eff7e",
+   "url": "https://app.notion.com/p/DE-CO-A-USA-O-DE-USA-A-CO-43fd8f935b2c805d8fa0f9f4358eff7e",
+   "pieza": "DE CO A USA O DE USA A CO",
+   "fecha": "2027-01-04",
+   "estado": "Por editar",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
    ],
    "marca": null,
    "servicios": [],
@@ -1823,32 +1877,6 @@
    "id": "43fd8f93-5b2c-80fe-8d6c-d8776164f43a",
    "url": "https://app.notion.com/p/DE-CO-A-USA-43fd8f935b2c80fe8d6cd8776164f43a",
    "pieza": "DE CO A USA",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43fd8f93-5b2c-805d-8fa0-f9f4358eff7e",
-   "url": "https://app.notion.com/p/DE-CO-A-USA-O-DE-USA-A-CO-43fd8f935b2c805d8fa0f9f4358eff7e",
-   "pieza": "DE CO A USA O DE USA A CO",
    "fecha": null,
    "estado": null,
    "formato": "Reel",
