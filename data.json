@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:40:41+00:00",
+ "actualizado": "2026-12-23T22:46:45+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -892,6 +892,33 @@
    "leads": null
   },
   {
+   "id": "43fd8f93-5b2c-8033-aef8-de0f909b51f3",
+   "url": "https://app.notion.com/p/CASILLERO-CHINA-43fd8f935b2c8033aef8de0f909b51f3",
+   "pieza": "CASILLERO CHINA",
+   "fecha": "2027-01-07",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia",
+    "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43fd8f93-5b2c-80d9-976d-d9d0f607774c",
    "url": "https://app.notion.com/p/FULFILLMENT-MX-43fd8f935b2c80d9976dd9d0f607774c",
    "pieza": "FULFILLMENT MX",
@@ -1501,33 +1528,6 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43fd8f93-5b2c-8033-aef8-de0f909b51f3",
-   "url": "https://app.notion.com/p/CASILLERO-CHINA-43fd8f935b2c8033aef8de0f909b51f3",
-   "pieza": "CASILLERO CHINA",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia",
-    "Ágilbox"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
