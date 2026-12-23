@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:50:50+00:00",
+ "actualizado": "2026-12-23T22:52:52+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -889,6 +889,32 @@
    "leads": null
   },
   {
+   "id": "43ed8f93-5b2c-80e6-b8c0-fbd895f92660",
+   "url": "https://app.notion.com/p/VIDEO-RUTA-PERU-EC-43ed8f935b2c80e6b8c0fbd895f92660",
+   "pieza": "VIDEO RUTA PERU EC",
+   "fecha": "2027-01-05",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8085-b672-f12d4f2ba838",
    "url": "https://app.notion.com/p/Pymes-CO-41ed8f935b2c8085b672f12d4f2ba838",
    "pieza": "Pymes CO",
@@ -934,6 +960,32 @@
    "paises": [
     "Colombia",
     "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-801f-9bad-e3c76d20ec8c",
+   "url": "https://app.notion.com/p/IMAGEN-1-DE-PERU-A-EC-43ed8f935b2c801f9bade3c76d20ec8c",
+   "pieza": "IMAGEN 1 DE PERU A EC",
+   "fecha": "2027-01-07",
+   "estado": "Programado",
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ecuador"
    ],
    "marca": null,
    "servicios": [],
@@ -2507,32 +2559,6 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-801f-9bad-e3c76d20ec8c",
-   "url": "https://app.notion.com/p/IMAGEN-1-DE-PERU-A-EC-43ed8f935b2c801f9bade3c76d20ec8c",
-   "pieza": "IMAGEN 1 DE PERU A EC",
-   "fecha": null,
-   "estado": null,
-   "formato": "Imagen",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Ecuador"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -4735,32 +4761,6 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-80e6-b8c0-fbd895f92660",
-   "url": "https://app.notion.com/p/VIDEO-RUTA-PERU-EC-43ed8f935b2c80e6b8c0fbd895f92660",
-   "pieza": "VIDEO RUTA PERU EC",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Ecuador"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
