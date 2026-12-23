@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:48:48+00:00",
+ "actualizado": "2026-12-23T22:50:50+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -732,11 +732,18 @@
    "url": "https://app.notion.com/p/VIDEO-FIN-DE-A-O-EC-43fd8f935b2c806382c3f3d75ea7bc9f",
    "pieza": "VIDEO FIN DE AÑO EC",
    "fecha": "2026-12-28",
-   "estado": null,
-   "formato": null,
+   "estado": "Por grabar",
+   "formato": "Reel",
    "categorias": [],
-   "redes": [],
-   "paises": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ecuador"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
