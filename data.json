@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:10:09+00:00",
+ "actualizado": "2026-12-23T22:12:11+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -514,7 +514,7 @@
    "url": "https://app.notion.com/p/Temporada-dic-CO-2-41ed8f935b2c809caee9e02c13fd38d2",
    "pieza": "Temporada dic CO 2",
    "fecha": "2026-12-04",
-   "estado": "Programado",
+   "estado": "Publicado",
    "formato": "Imagen",
    "categorias": [
     "Conexión",
@@ -596,6 +596,35 @@
    "url": "https://app.notion.com/p/VIDEO-JOSE-CLIENTES-43ed8f935b2c80fd99a2f2474358699c",
    "pieza": "VIDEO JOSE CLIENTES",
    "fecha": "2026-12-23",
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia",
+    "México",
+    "Ecuador",
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8013-ac66-f22dcaf6acba",
+   "url": "https://app.notion.com/p/VIDEO-NAVIDAD-43ed8f935b2c8013ac66f22dcaf6acba",
+   "pieza": "VIDEO NAVIDAD",
+   "fecha": "2026-12-24",
    "estado": "Publicado",
    "formato": "Reel",
    "categorias": [],
@@ -714,6 +743,35 @@
    ],
    "paises": [
     "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-809c-acdc-e2edbf03da3c",
+   "url": "https://app.notion.com/p/VIDEO-A-O-NUEVO-43ed8f935b2c809cacdce2edbf03da3c",
+   "pieza": "VIDEO AÑO NUEVO",
+   "fecha": "2026-12-31",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia",
+    "México",
+    "Ecuador",
+    "USA"
    ],
    "marca": null,
    "servicios": [],
@@ -3488,35 +3546,6 @@
    "leads": null
   },
   {
-   "id": "43ed8f93-5b2c-809c-acdc-e2edbf03da3c",
-   "url": "https://app.notion.com/p/VIDEO-A-O-NUEVO-43ed8f935b2c809cacdce2edbf03da3c",
-   "pieza": "VIDEO AÑO NUEVO",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia",
-    "México",
-    "Ecuador",
-    "USA"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "43ed8f93-5b2c-8011-849f-e6ef7ce2126d",
    "url": "https://app.notion.com/p/VIDEO-BODEGA-ELKIN-MX-43ed8f935b2c8011849fe6ef7ce2126d",
    "pieza": "VIDEO BODEGA ELKIN MX",
@@ -4265,35 +4294,6 @@
    ],
    "paises": [
     "México"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-8013-ac66-f22dcaf6acba",
-   "url": "https://app.notion.com/p/VIDEO-NAVIDAD-43ed8f935b2c8013ac66f22dcaf6acba",
-   "pieza": "VIDEO NAVIDAD",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia",
-    "México",
-    "Ecuador",
-    "USA"
    ],
    "marca": null,
    "servicios": [],
