@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:55:24+00:00",
+ "actualizado": "2026-12-28T23:57:26+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -544,7 +544,7 @@
    "url": "https://app.notion.com/p/VIDEO-DD-MX-1-43ed8f935b2c8025ad9ed00299fd3148",
    "pieza": "VIDEO DD MX - 1",
    "fecha": "2026-12-22",
-   "estado": null,
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [],
    "redes": [
@@ -628,7 +628,7 @@
    "url": "https://app.notion.com/p/VIDEO-CLIENTE-MONTSERRAT-MX-43fd8f935b2c80aa808df9ca5eeba73a",
    "pieza": "VIDEO CLIENTE MONTSERRAT MX",
    "fecha": "2026-12-26",
-   "estado": "Programado",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [],
    "redes": [
@@ -654,7 +654,7 @@
    "url": "https://app.notion.com/p/VIDEO-FERIA-DE-CALI-43ed8f935b2c8089bae5f009df058092",
    "pieza": "VIDEO FERIA DE CALI",
    "fecha": "2026-12-26",
-   "estado": "Programado",
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [],
    "redes": [
@@ -862,7 +862,7 @@
    "url": "https://app.notion.com/p/VIDEO-DD-MX-3-43ed8f935b2c807581c8e3e05a384caa",
    "pieza": "VIDEO DD MX - 3",
    "fecha": "2026-12-30",
-   "estado": null,
+   "estado": "Programado",
    "formato": "Reel",
    "categorias": [],
    "redes": [
