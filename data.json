@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:35:09+00:00",
+ "actualizado": "2026-12-28T23:43:14+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -769,6 +769,30 @@
    ],
    "paises": [
     "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "444d8f93-5b2c-8022-9662-c8d63a580dd0",
+   "url": "https://app.notion.com/p/MINI-RECAP-FRANCIA-444d8f935b2c80229662c8d63a580dd0",
+   "pieza": "MINI RECAP FRANCIA",
+   "fecha": "2026-12-29",
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "TikTok",
+    "YouTube"
+   ],
+   "paises": [
+    "Colombia"
    ],
    "marca": null,
    "servicios": [],
