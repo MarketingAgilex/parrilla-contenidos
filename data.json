@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:54:54+00:00",
+ "actualizado": "2026-12-28T23:35:09+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -722,6 +722,32 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "444d8f93-5b2c-808f-8af3-e6d15ce6bad1",
+   "url": "https://app.notion.com/p/VIDEO-DE-BLOOPERS-444d8f935b2c808f8af3e6d15ce6bad1",
+   "pieza": "VIDEO DE BLOOPERS",
+   "fecha": "2026-12-28",
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
