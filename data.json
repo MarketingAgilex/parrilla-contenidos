@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:57:26+00:00",
+ "actualizado": "2026-12-29T03:23:06+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -2109,6 +2109,25 @@
    "leads": null
   },
   {
+   "id": "445d8f93-5b2c-80dc-9a45-d56ccc1f7b6a",
+   "url": "https://app.notion.com/p/COSTA-RICA-PAGO-CONTRA-ENTREGA-445d8f935b2c80dc9a45d56ccc1f7b6a",
+   "pieza": "COSTA RICA PAGO CONTRA ENTREGA",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8094-8912-e5db4a647582",
    "url": "https://app.notion.com/p/Cristina-Warner-2-41ed8f935b2c80948912e5db4a647582",
    "pieza": "Cristina Warner 2",
@@ -3261,6 +3280,25 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-80ed-b64b-d7bfc8f6296d",
+   "url": "https://app.notion.com/p/PREG-445d8f935b2c80edb64bd7bfc8f6296d",
+   "pieza": "PREG",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
