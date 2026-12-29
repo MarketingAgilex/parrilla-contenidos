@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T03:25:08+00:00",
+ "actualizado": "2026-12-29T03:27:11+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -2209,6 +2209,25 @@
    "leads": null
   },
   {
+   "id": "445d8f93-5b2c-803a-aec6-fe82024afa37",
+   "url": "https://app.notion.com/p/C-MO-LLEGAR-ITAGUI-445d8f935b2c803aaec6fe82024afa37",
+   "pieza": "CÓMO LLEGAR ITAGUI",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43fd8f93-5b2c-80fe-8d6c-d8776164f43a",
    "url": "https://app.notion.com/p/DE-CO-A-USA-43fd8f935b2c80fe8d6cd8776164f43a",
    "pieza": "DE CO A USA",
@@ -3140,6 +3159,25 @@
    "leads": null
   },
   {
+   "id": "445d8f93-5b2c-809a-a1ca-d7d930b8fe52",
+   "url": "https://app.notion.com/p/LLEGAMOS-A-MDE-445d8f935b2c809aa1cad7d930b8fe52",
+   "pieza": "LLEGAMOS A MDE",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-806f-80c6-dc1d70ebf28e",
    "url": "https://app.notion.com/p/Medell-n-41ed8f935b2c806f80c6dc1d70ebf28e",
    "pieza": "Medellín",
@@ -3287,8 +3325,8 @@
   },
   {
    "id": "445d8f93-5b2c-80ed-b64b-d7bfc8f6296d",
-   "url": "https://app.notion.com/p/PREGUNTAS-ITAGUI-CLIEN-445d8f935b2c80edb64bd7bfc8f6296d",
-   "pieza": "PREGUNTAS ITAGUI CLIEN",
+   "url": "https://app.notion.com/p/PREGUNTAS-ITAGUI-CLIENTES-445d8f935b2c80edb64bd7bfc8f6296d",
+   "pieza": "PREGUNTAS ITAGUI CLIENTES",
    "fecha": null,
    "estado": null,
    "formato": null,
@@ -4875,6 +4913,25 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-8019-83a6-f38ae5daf8cb",
+   "url": "https://app.notion.com/p/VIDEO-TERMINAL-CARGA-MDE-445d8f935b2c801983a6f38ae5daf8cb",
+   "pieza": "VIDEO TERMINAL CARGA MDE",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
