@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:50:23+00:00",
+ "actualizado": "2026-12-29T22:52:26+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1095,6 +1095,35 @@
    "leads": null
   },
   {
+   "id": "41ed8f93-5b2c-80f5-a122-f0d1f424c47f",
+   "url": "https://app.notion.com/p/Pymes-MX-4-41ed8f935b2c80f5a122f0d1f424c47f",
+   "pieza": "Pymes MX 4",
+   "fecha": "2027-01-06",
+   "estado": "Programado",
+   "formato": "Imagen",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "LinkedIn",
+    "Facebook"
+   ],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43fd8f93-5b2c-8033-aef8-de0f909b51f3",
    "url": "https://app.notion.com/p/CASILLERO-CHINA-43fd8f935b2c8033aef8de0f909b51f3",
    "pieza": "CASILLERO CHINA",
@@ -1215,6 +1244,32 @@
    ],
    "paises": [
     "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-80f1-bdbd-f36a422a46c7",
+   "url": "https://app.notion.com/p/VIDEO-MX-PAQUTE-6-2-445d8f935b2c80f1bdbdf36a422a46c7",
+   "pieza": "VIDEO MX PAQUTE 6 2",
+   "fecha": "2027-01-08",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook",
+    "YouTube"
+   ],
+   "paises": [
+    "México"
    ],
    "marca": null,
    "servicios": [],
@@ -3897,35 +3952,6 @@
    "leads": null
   },
   {
-   "id": "41ed8f93-5b2c-80f5-a122-f0d1f424c47f",
-   "url": "https://app.notion.com/p/Pymes-MX-4-41ed8f935b2c80f5a122f0d1f424c47f",
-   "pieza": "Pymes MX 4",
-   "fecha": null,
-   "estado": "Por publicar",
-   "formato": "Imagen",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "LinkedIn",
-    "Facebook"
-   ],
-   "paises": [
-    "México"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41ed8f93-5b2c-8011-a269-c18116cb214b",
    "url": "https://app.notion.com/p/Pymes-MX-5-1-41ed8f935b2c8011a269c18116cb214b",
    "pieza": "Pymes MX 5 (1)",
@@ -5007,34 +5033,22 @@
    "url": "https://app.notion.com/p/VIDEO-MX-PAQUETE-6-3-445d8f935b2c80b6a8c3d6be6e3212aa",
    "pieza": "VIDEO MX PAQUETE 6 3",
    "fecha": null,
-   "estado": null,
-   "formato": null,
+   "estado": "Programado",
+   "formato": "Reel",
    "categorias": [],
-   "redes": [],
-   "paises": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook",
+    "YouTube"
+   ],
+   "paises": [
+    "México"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
-   "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "445d8f93-5b2c-80f1-bdbd-f36a422a46c7",
-   "url": "https://app.notion.com/p/VIDEO-MX-PAQUTE-6-2-445d8f935b2c80f1bdbdf36a422a46c7",
-   "pieza": "VIDEO MX PAQUTE 6 2",
-   "fecha": null,
-   "estado": null,
-   "formato": null,
-   "categorias": [],
-   "redes": [],
-   "paises": [],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
