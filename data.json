@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:29:56+00:00",
+ "actualizado": "2026-12-29T22:31:58+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -973,7 +973,8 @@
    "categorias": [],
    "redes": [
     "Instagram",
-    "Facebook"
+    "Facebook",
+    "YouTube"
    ],
    "paises": [
     "Ágilbox"
@@ -2116,6 +2117,32 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-808c-9356-c905cf82aa0b",
+   "url": "https://app.notion.com/p/CLIENTE-FUERA-DE-USA-445d8f935b2c808c9356c905cf82aa0b",
+   "pieza": "CLIENTE FUERA DE USA",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -4160,14 +4187,20 @@
    "pieza": "VIDEO CASILLERO ELI",
    "fecha": null,
    "estado": null,
-   "formato": null,
+   "formato": "Reel",
    "categorias": [],
-   "redes": [],
-   "paises": [],
+   "redes": [
+    "Instagram",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ágilbox"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
-   "tiene_referencia": 0,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -4179,10 +4212,16 @@
    "pieza": "VIDEO CASILLERO TOUR DE COMPRAS",
    "fecha": null,
    "estado": null,
-   "formato": null,
+   "formato": "Reel",
    "categorias": [],
-   "redes": [],
-   "paises": [],
+   "redes": [
+    "YouTube",
+    "Instagram",
+    "Facebook"
+   ],
+   "paises": [
+    "Ágilbox"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
