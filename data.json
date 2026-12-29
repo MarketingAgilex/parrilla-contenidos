@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:48:20+00:00",
+ "actualizado": "2026-12-29T22:50:23+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -978,6 +978,32 @@
    "paises": [
     "Colombia",
     "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8034-b000-cc33d01c3c0b",
+   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-1-43ed8f935b2c8034b000cc33d01c3c0b",
+   "pieza": "VIDEO INMERSIÓN MX ELKIS 1",
+   "fecha": "2027-01-04",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "México"
    ],
    "marca": null,
    "servicios": [],
@@ -3788,7 +3814,7 @@
    "url": "https://app.notion.com/p/Pymes-MX-1-41ed8f935b2c8077a44dd20adae2f01d",
    "pieza": "Pymes MX 1",
    "fecha": null,
-   "estado": "Por publicar",
+   "estado": "Publicado",
    "formato": "Imagen",
    "categorias": [
     "Informativo",
@@ -3904,7 +3930,7 @@
    "url": "https://app.notion.com/p/Pymes-MX-5-1-41ed8f935b2c8011a269c18116cb214b",
    "pieza": "Pymes MX 5 (1)",
    "fecha": null,
-   "estado": "Por publicar",
+   "estado": "Publicado",
    "formato": "Imagen",
    "categorias": [
     "Informativo",
@@ -4914,32 +4940,6 @@
    ],
    "paises": [
     "Ecuador"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-8034-b000-cc33d01c3c0b",
-   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-1-43ed8f935b2c8034b000cc33d01c3c0b",
-   "pieza": "VIDEO INMERSIÓN MX ELKIS 1",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "México"
    ],
    "marca": null,
    "servicios": [],
