@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:42:11+00:00",
+ "actualizado": "2026-12-29T22:44:14+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1095,6 +1095,34 @@
    "leads": null
   },
   {
+   "id": "41ed8f93-5b2c-808d-adf2-c0d278103ed8",
+   "url": "https://app.notion.com/p/Casillero-USA-LATAM-2-41ed8f935b2c808dadf2c0d278103ed8",
+   "pieza": "Casillero USA - LATAM 2",
+   "fecha": "2027-01-07",
+   "estado": "Programado",
+   "formato": "Imagen",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43ed8f93-5b2c-801f-9bad-e3c76d20ec8c",
    "url": "https://app.notion.com/p/IMAGEN-1-DE-PERU-A-EC-43ed8f935b2c801f9bade3c76d20ec8c",
    "pieza": "IMAGEN 1 DE PERU A EC",
@@ -1275,6 +1303,30 @@
    "leads": null
   },
   {
+   "id": "445d8f93-5b2c-80fc-8947-c84fff454f5d",
+   "url": "https://app.notion.com/p/RECOLECCI-N-RIONEGRO-445d8f935b2c80fc8947c84fff454f5d",
+   "pieza": "RECOLECCIÓN RIONEGRO",
+   "fecha": "2027-01-13",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "YouTube",
+    "TikTok"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-804c-9754-d5ffe46c03af",
    "url": "https://app.notion.com/p/Pymes-EC-3-41ed8f935b2c804c9754d5ffe46c03af",
    "pieza": "Pymes EC 3",
@@ -1293,6 +1345,30 @@
    ],
    "paises": [
     "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-80d1-92b4-cf06cb73dd19",
+   "url": "https://app.notion.com/p/C-MO-LLEGAR-A-BEL-N-445d8f935b2c80d192b4cf06cb73dd19",
+   "pieza": "CÓMO LLEGAR A BELÉN",
+   "fecha": "2027-01-15",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "YouTube",
+    "TikTok"
+   ],
+   "paises": [
+    "Colombia"
    ],
    "marca": null,
    "servicios": [],
@@ -2004,34 +2080,6 @@
    "leads": null
   },
   {
-   "id": "41ed8f93-5b2c-808d-adf2-c0d278103ed8",
-   "url": "https://app.notion.com/p/Casillero-USA-LATAM-2-41ed8f935b2c808dadf2c0d278103ed8",
-   "pieza": "Casillero USA - LATAM 2",
-   "fecha": null,
-   "estado": "Por publicar",
-   "formato": "Imagen",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "Facebook"
-   ],
-   "paises": [
-    "USA"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41ed8f93-5b2c-8023-b6f2-ef7dda3be36e",
    "url": "https://app.notion.com/p/Casillero-USA-MX-1-41ed8f935b2c8023b6f2ef7dda3be36e",
    "pieza": "Casillero USA - MX 1",
@@ -2423,25 +2471,6 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "445d8f93-5b2c-80d1-92b4-cf06cb73dd19",
-   "url": "https://app.notion.com/p/C-MO-LLEGAR-A-BEL-N-445d8f935b2c80d192b4cf06cb73dd19",
-   "pieza": "CÓMO LLEGAR A BELÉN",
-   "fecha": null,
-   "estado": null,
-   "formato": null,
-   "categorias": [],
-   "redes": [],
-   "paises": [],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -3886,30 +3915,6 @@
     "TikTok",
     "YouTube",
     "Facebook"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "445d8f93-5b2c-80fc-8947-c84fff454f5d",
-   "url": "https://app.notion.com/p/RECOLECCI-N-RIONEGRO-445d8f935b2c80fc8947c84fff454f5d",
-   "pieza": "RECOLECCIÓN RIONEGRO",
-   "fecha": null,
-   "estado": "Programado",
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "YouTube",
-    "TikTok"
    ],
    "paises": [
     "Colombia"
