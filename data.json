@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:52:26+00:00",
+ "actualizado": "2026-12-29T22:54:29+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1284,7 +1284,7 @@
    "id": "445d8f93-5b2c-808c-9356-c905cf82aa0b",
    "url": "https://app.notion.com/p/CLIENTE-FUERA-DE-USA-445d8f935b2c808c9356c905cf82aa0b",
    "pieza": "CLIENTE FUERA DE USA",
-   "fecha": "2027-01-12",
+   "fecha": "2027-01-11",
    "estado": "Programado",
    "formato": "Reel",
    "categorias": [],
@@ -1301,6 +1301,32 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8011-849f-e6ef7ce2126d",
+   "url": "https://app.notion.com/p/VIDEO-BODEGA-ELKIN-MX-43ed8f935b2c8011849fe6ef7ce2126d",
+   "pieza": "VIDEO BODEGA ELKIN MX",
+   "fecha": "2027-01-11",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "México"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -1400,6 +1426,35 @@
    ],
    "paises": [
     "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "41ed8f93-5b2c-80fc-a227-ee9f82880aeb",
+   "url": "https://app.notion.com/p/Pymes-MX-2-41ed8f935b2c80fca227ee9f82880aeb",
+   "pieza": "Pymes MX 2",
+   "fecha": "2027-01-13",
+   "estado": "Programado",
+   "formato": "Imagen",
+   "categorias": [
+    "Informativo",
+    "Venta"
+   ],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "LinkedIn",
+    "Facebook"
+   ],
+   "paises": [
+    "México"
    ],
    "marca": null,
    "servicios": [],
@@ -1527,6 +1582,32 @@
    ],
    "paises": [
     "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-8091-8fc6-d1e2ad1cae50",
+   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-3-43ed8f935b2c80918fc6d1e2ad1cae50",
+   "pieza": "VIDEO INMERSIÓN MX ELKIS 3",
+   "fecha": "2027-01-15",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "México"
    ],
    "marca": null,
    "servicios": [],
@@ -3894,35 +3975,6 @@
    "leads": null
   },
   {
-   "id": "41ed8f93-5b2c-80fc-a227-ee9f82880aeb",
-   "url": "https://app.notion.com/p/Pymes-MX-2-41ed8f935b2c80fca227ee9f82880aeb",
-   "pieza": "Pymes MX 2",
-   "fecha": null,
-   "estado": "Por publicar",
-   "formato": "Imagen",
-   "categorias": [
-    "Informativo",
-    "Venta"
-   ],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "LinkedIn",
-    "Facebook"
-   ],
-   "paises": [
-    "México"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41ed8f93-5b2c-801d-adbe-efff07bac08e",
    "url": "https://app.notion.com/p/Pymes-MX-3-41ed8f935b2c801dadbeefff07bac08e",
    "pieza": "Pymes MX 3",
@@ -4248,32 +4300,6 @@
    ],
    "paises": [
     "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-8011-849f-e6ef7ce2126d",
-   "url": "https://app.notion.com/p/VIDEO-BODEGA-ELKIN-MX-43ed8f935b2c8011849fe6ef7ce2126d",
-   "pieza": "VIDEO BODEGA ELKIN MX",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "México"
    ],
    "marca": null,
    "servicios": [],
@@ -4980,32 +5006,6 @@
    "id": "43ed8f93-5b2c-808f-8145-f600295c0f85",
    "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-2-43ed8f935b2c808f8145f600295c0f85",
    "pieza": "VIDEO INMERSIÓN MX ELKIS 2",
-   "fecha": null,
-   "estado": null,
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "México"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-8091-8fc6-d1e2ad1cae50",
-   "url": "https://app.notion.com/p/VIDEO-INMERSI-N-MX-ELKIS-3-43ed8f935b2c80918fc6d1e2ad1cae50",
-   "pieza": "VIDEO INMERSIÓN MX ELKIS 3",
    "fecha": null,
    "estado": null,
    "formato": "Reel",
