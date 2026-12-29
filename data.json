@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:38:07+00:00",
+ "actualizado": "2026-12-29T22:42:11+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -500,6 +500,30 @@
     "LinkedIn",
     "YouTube",
     "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-809a-a1ca-d7d930b8fe52",
+   "url": "https://app.notion.com/p/LLEGAMOS-A-MDE-445d8f935b2c809aa1cad7d930b8fe52",
+   "pieza": "LLEGAMOS A MDE",
+   "fecha": "2026-12-06",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "YouTube",
+    "TikTok"
    ],
    "paises": [
     "Colombia"
@@ -1015,30 +1039,6 @@
    "leads": null
   },
   {
-   "id": "445d8f93-5b2c-803a-aec6-fe82024afa37",
-   "url": "https://app.notion.com/p/C-MO-LLEGAR-ITAGUI-445d8f935b2c803aaec6fe82024afa37",
-   "pieza": "CÓMO LLEGAR ITAGUI",
-   "fecha": "2027-01-06",
-   "estado": "Programado",
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "YouTube",
-    "TikTok"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41ed8f93-5b2c-8085-b672-f12d4f2ba838",
    "url": "https://app.notion.com/p/Pymes-CO-41ed8f935b2c8085b672f12d4f2ba838",
    "pieza": "Pymes CO",
@@ -1110,6 +1110,30 @@
    ],
    "paises": [
     "Ecuador"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-803a-aec6-fe82024afa37",
+   "url": "https://app.notion.com/p/C-MO-LLEGAR-ITAGUI-445d8f935b2c803aaec6fe82024afa37",
+   "pieza": "CÓMO LLEGAR ITAGUI",
+   "fecha": "2027-01-08",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "YouTube",
+    "TikTok"
+   ],
+   "paises": [
+    "Colombia"
    ],
    "marca": null,
    "servicios": [],
@@ -3424,25 +3448,6 @@
    "leads": null
   },
   {
-   "id": "445d8f93-5b2c-809a-a1ca-d7d930b8fe52",
-   "url": "https://app.notion.com/p/LLEGAMOS-A-MDE-445d8f935b2c809aa1cad7d930b8fe52",
-   "pieza": "LLEGAMOS A MDE",
-   "fecha": null,
-   "estado": null,
-   "formato": null,
-   "categorias": [],
-   "redes": [],
-   "paises": [],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "41ed8f93-5b2c-806f-80c6-dc1d70ebf28e",
    "url": "https://app.notion.com/p/Medell-n-41ed8f935b2c806f80c6dc1d70ebf28e",
    "pieza": "Medellín",
@@ -3899,15 +3904,20 @@
    "url": "https://app.notion.com/p/RECOLECCI-N-RIONEGRO-445d8f935b2c80fc8947c84fff454f5d",
    "pieza": "RECOLECCIÓN RIONEGRO",
    "fecha": null,
-   "estado": null,
-   "formato": null,
+   "estado": "Programado",
+   "formato": "Reel",
    "categorias": [],
-   "redes": [],
-   "paises": [],
+   "redes": [
+    "YouTube",
+    "TikTok"
+   ],
+   "paises": [
+    "Colombia"
+   ],
    "marca": null,
    "servicios": [],
    "etapa": null,
-   "tiene_referencia": 0,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
