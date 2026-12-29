@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:46:17+00:00",
+ "actualizado": "2026-12-29T22:48:20+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1204,7 +1204,7 @@
    "url": "https://app.notion.com/p/CLIENTE-FUERA-DE-USA-445d8f935b2c808c9356c905cf82aa0b",
    "pieza": "CLIENTE FUERA DE USA",
    "fecha": "2027-01-12",
-   "estado": null,
+   "estado": "Programado",
    "formato": "Reel",
    "categorias": [],
    "redes": [
@@ -1348,6 +1348,31 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-8003-966a-f3a446877c51",
+   "url": "https://app.notion.com/p/IMAGEN-PYME-USA-445d8f935b2c8003966af3a446877c51",
+   "pieza": "IMAGEN PYME USA",
+   "fecha": "2027-01-14",
+   "estado": "Por editar",
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "Facebook"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
