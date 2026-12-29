@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:34:01+00:00",
+ "actualizado": "2026-12-29T22:36:04+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1175,6 +1175,32 @@
    "leads": null
   },
   {
+   "id": "445d8f93-5b2c-80d7-9f00-f676f95dd92b",
+   "url": "https://app.notion.com/p/CARRUSEL-LEY-445d8f935b2c80d79f00f676f95dd92b",
+   "pieza": "CARRUSEL LEY",
+   "fecha": "2027-01-13",
+   "estado": "Programado",
+   "formato": "Carrusel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "LinkedIn",
+    "TikTok",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "43fd8f93-5b2c-80a2-a5e8-f693647e524a",
    "url": "https://app.notion.com/p/CARRUSEL-RUTAS-PROPIAS-43fd8f935b2c80a2a5e8f693647e524a",
    "pieza": "CARRUSEL RUTAS PROPIAS",
@@ -1195,6 +1221,32 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80dc-bc2f-f15ffb2a3764",
+   "url": "https://app.notion.com/p/IMAGEN-2-GENERAL-GILBOX-43ed8f935b2c80dcbc2ff15ffb2a3764",
+   "pieza": "IMAGEN 2 GENERAL ÁGILBOX",
+   "fecha": "2027-01-13",
+   "estado": "Programado",
+   "formato": "Imagen",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Ágilbox"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -1705,25 +1757,6 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "445d8f93-5b2c-80d7-9f00-f676f95dd92b",
-   "url": "https://app.notion.com/p/CARRUSEL-LEY-445d8f935b2c80d79f00f676f95dd92b",
-   "pieza": "CARRUSEL LEY",
-   "fecha": null,
-   "estado": null,
-   "formato": null,
-   "categorias": [],
-   "redes": [],
-   "paises": [],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -2981,32 +3014,6 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43ed8f93-5b2c-80dc-bc2f-f15ffb2a3764",
-   "url": "https://app.notion.com/p/IMAGEN-2-GENERAL-GILBOX-43ed8f935b2c80dcbc2ff15ffb2a3764",
-   "pieza": "IMAGEN 2 GENERAL ÁGILBOX",
-   "fecha": null,
-   "estado": null,
-   "formato": "Imagen",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Ágilbox"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
