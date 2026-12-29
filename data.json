@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:36:04+00:00",
+ "actualizado": "2026-12-29T22:38:07+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1015,6 +1015,30 @@
    "leads": null
   },
   {
+   "id": "445d8f93-5b2c-803a-aec6-fe82024afa37",
+   "url": "https://app.notion.com/p/C-MO-LLEGAR-ITAGUI-445d8f935b2c803aaec6fe82024afa37",
+   "pieza": "CÓMO LLEGAR ITAGUI",
+   "fecha": "2027-01-06",
+   "estado": "Programado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "YouTube",
+    "TikTok"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-8085-b672-f12d4f2ba838",
    "url": "https://app.notion.com/p/Pymes-CO-41ed8f935b2c8085b672f12d4f2ba838",
    "pieza": "Pymes CO",
@@ -1194,33 +1218,7 @@
    "marca": null,
    "servicios": [],
    "etapa": null,
-   "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "43fd8f93-5b2c-80a2-a5e8-f693647e524a",
-   "url": "https://app.notion.com/p/CARRUSEL-RUTAS-PROPIAS-43fd8f935b2c80a2a5e8f693647e524a",
-   "pieza": "CARRUSEL RUTAS PROPIAS",
-   "fecha": "2027-01-13",
-   "estado": "Por editar",
-   "formato": "Carrusel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
+   "tiene_referencia": 1,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
@@ -1844,6 +1842,32 @@
    "leads": null
   },
   {
+   "id": "43fd8f93-5b2c-80a2-a5e8-f693647e524a",
+   "url": "https://app.notion.com/p/CARRUSEL-RUTAS-PROPIAS-43fd8f935b2c80a2a5e8f693647e524a",
+   "pieza": "CARRUSEL RUTAS PROPIAS",
+   "fecha": null,
+   "estado": null,
+   "formato": "Carrusel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
    "id": "41ed8f93-5b2c-80c0-b0a1-e15101c126fc",
    "url": "https://app.notion.com/p/Casillero-USA-CO-41ed8f935b2c80c0b0a1e15101c126fc",
    "pieza": "Casillero USA - CO",
@@ -2384,25 +2408,6 @@
    "id": "445d8f93-5b2c-80d1-92b4-cf06cb73dd19",
    "url": "https://app.notion.com/p/C-MO-LLEGAR-A-BEL-N-445d8f935b2c80d192b4cf06cb73dd19",
    "pieza": "CÓMO LLEGAR A BELÉN",
-   "fecha": null,
-   "estado": null,
-   "formato": null,
-   "categorias": [],
-   "redes": [],
-   "paises": [],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 0,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
-   "id": "445d8f93-5b2c-803a-aec6-fe82024afa37",
-   "url": "https://app.notion.com/p/C-MO-LLEGAR-ITAGUI-445d8f935b2c803aaec6fe82024afa37",
-   "pieza": "CÓMO LLEGAR ITAGUI",
    "fecha": null,
    "estado": null,
    "formato": null,
