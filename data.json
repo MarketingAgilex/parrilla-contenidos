@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T03:47:26+00:00",
+ "actualizado": "2026-12-29T20:18:21+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -1604,6 +1604,25 @@
    "servicios": [],
    "etapa": null,
    "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "445d8f93-5b2c-80d7-9f00-f676f95dd92b",
+   "url": "https://app.notion.com/p/CARRUSEL-445d8f935b2c80d79f00f676f95dd92b",
+   "pieza": "CARRUSEL",
+   "fecha": null,
+   "estado": null,
+   "formato": null,
+   "categorias": [],
+   "redes": [],
+   "paises": [],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 0,
    "tiene_link": 0,
    "alcance": null,
    "interacciones": null,
