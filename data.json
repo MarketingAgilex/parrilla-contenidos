@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:14:06+00:00",
+ "actualizado": "2026-12-31T17:16:09+00:00",
  "fuente": "Notion · PARRILLA DE CONTENIDOS ÁGILEX",
  "piezas": [
   {
@@ -498,6 +498,32 @@
     "Instagram",
     "TikTok",
     "LinkedIn",
+    "YouTube",
+    "Facebook"
+   ],
+   "paises": [
+    "Colombia"
+   ],
+   "marca": null,
+   "servicios": [],
+   "etapa": null,
+   "tiene_referencia": 1,
+   "tiene_link": 0,
+   "alcance": null,
+   "interacciones": null,
+   "leads": null
+  },
+  {
+   "id": "43ed8f93-5b2c-80b0-b1e4-e8df0a8e92e6",
+   "url": "https://app.notion.com/p/VIDEO-D-A-DE-LAS-VELITAS-43ed8f935b2c80b0b1e4e8df0a8e92e6",
+   "pieza": "VIDEO DÍA DE LAS VELITAS",
+   "fecha": "2026-12-07",
+   "estado": "Publicado",
+   "formato": "Reel",
+   "categorias": [],
+   "redes": [
+    "Instagram",
+    "TikTok",
     "YouTube",
     "Facebook"
    ],
@@ -1337,7 +1363,7 @@
    "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-43ed8f935b2c80738350cb59e820ff86",
    "pieza": "VIDEO EC EN QUITO STEPHA",
    "fecha": "2027-01-12",
-   "estado": null,
+   "estado": "Publicado",
    "formato": "Reel",
    "categorias": [],
    "redes": [
@@ -4496,32 +4522,6 @@
    "leads": null
   },
   {
-   "id": "43ed8f93-5b2c-80b0-b1e4-e8df0a8e92e6",
-   "url": "https://app.notion.com/p/VIDEO-D-A-DE-LAS-VELITAS-43ed8f935b2c80b0b1e4e8df0a8e92e6",
-   "pieza": "VIDEO DÍA DE LAS VELITAS",
-   "fecha": null,
-   "estado": "Publicado",
-   "formato": "Reel",
-   "categorias": [],
-   "redes": [
-    "Instagram",
-    "TikTok",
-    "YouTube",
-    "Facebook"
-   ],
-   "paises": [
-    "Colombia"
-   ],
-   "marca": null,
-   "servicios": [],
-   "etapa": null,
-   "tiene_referencia": 1,
-   "tiene_link": 0,
-   "alcance": null,
-   "interacciones": null,
-   "leads": null
-  },
-  {
    "id": "43ed8f93-5b2c-8025-b20c-c47abb8b75ae",
    "url": "https://app.notion.com/p/VIDEO-EC-EN-QUITO-STEPHA-1-43ed8f935b2c8025b20cc47abb8b75ae",
    "pieza": "VIDEO EC EN QUITO STEPHA (1)",
@@ -5409,7 +5409,7 @@
    "url": "https://app.notion.com/p/VIDEO-GILBOX-43ed8f935b2c80a7877dccabccaf0844",
    "pieza": "VIDEO ÁGILBOX",
    "fecha": null,
-   "estado": "Publicado",
+   "estado": null,
    "formato": "Reel",
    "categorias": [],
    "redes": [
